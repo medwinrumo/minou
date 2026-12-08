@@ -22,6 +22,7 @@
 - 3 — Intégrer `marked` + `highlight.js` dans `MessageList.jsx` pour le rendu Markdown
 - 4 — CRUD conversations Firestore + affichage sidebar
 - 5 — Dropdown modèle fonctionnel dans `InputArea.jsx`
+- V2, conception de l'agent (avant la première ligne de code MCP) — Code Mode ou appels d'outils directs ? Comparer Code Mode (bac à sable requis : Workers, ou sous-processus isolé sur le VPS Node) à la recherche d'outils et aux appels directs, sur les connecteurs prévus (section 19 du CLAUDE.md). Point de départ : `~/dev/wiki/mcp-code-mode.md` (inscrit le 08/12/2026).
 
 ### Réalisées
 _(aucune pour l'instant)_
