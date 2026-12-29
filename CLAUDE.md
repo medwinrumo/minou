@@ -716,3 +716,9 @@ L'architecture de Minou (V1 et V2) doit **anticiper l'interopérabilité avec ce
 
 *Brief rédigé en mars 2026 — Medwin & Claude*
 *Version : 1.0 — À mettre à jour au fil des décisions techniques prises avec Claude Code*
+
+---
+
+## Consignes reprises de la mémoire automatique (29/12/2026)
+
+- Le projet Firebase `minou-3850` a été supprimé le 08/04/2026 (premier jet) ; ne pas supposer que Firebase sera au cœur de la prochaine version.
